@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en" class="has-background-light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nasir Uddin Bulbul - Portfolio</title>
+  <!-- Bulma CSS Framework -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.0/css/bulma.min.css">
+  <!-- Google Fonts for a nicer typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <!-- Font Awesome for Icons -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+  <style>
+    /* Apply Poppins font to the whole page */
+    body, .title, .subtitle, .button {
+      font-family: 'Poppins', sans-serif;
+    }
+
+    /* Gradient background for the main profile column */
+    .profile-sidebar {
+      background: linear-gradient(135deg, #2c3e50, #34495e);
+      color: #ecf0f1;
+      border-radius: 10px;
+      padding: 2rem;
+    }
+
+    /* Stylish rounded profile picture with a subtle shadow */
+    .profile-picture {
+      border-radius: 50%;
+      border: 5px solid #ecf0f1;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+    
+    /* Custom styling for the main content box */
+    .content-box {
+        background-color: #ffffff;
+        border-radius: 10px;
+        box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+        padding: 2.5rem;
+    }
+
+    /* Vertical Timeline for Experience Section */
+    .timeline {
+      position: relative;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .timeline::after {
+      content: '';
+      position: absolute;
+      width: 3px;
+      background-color: #7f8c8d;
+      top: 0;
+      bottom: 0;
+      left: 15px; /* Position the line */
+      margin-left: -3px;
+      border-radius: 3px;
+    }
+    .timeline-item {
+      padding: 10px 40px;
+      position: relative;
+      background-color: inherit;
+    }
+    .timeline-item::before {
+      content: '\f0b1'; /* Font Awesome briefcase icon */
+      font-family: 'Font Awesome 6 Free';
+      font-weight: 900;
+      position: absolute;
+      left: 0;
+      top: 12px;
+      width: 30px;
+      height: 30px;
+      line-height: 30px;
+      text-align: center;
+      border-radius: 50%;
+      background-color: #34495e;
+      color: white;
+      z-index: 1;
+    }
+
+    .contact-icon {
+        transition: transform 0.3s ease;
+    }
+    .contact-icon:hover {
+        transform: scale(1.2);
+    }
+  </style>
+</head>
+<body>
+
+  <section class="section">
+    <div class="container">
+      <div class="columns is-centered">
+        <div class="column is-10">
+          <div class="columns">
+
+            <!-- Left Column: Profile Card -->
+            <div class="column is-4">
+              <div class="profile-sidebar has-text-centered">
+                <!-- IMPORTANT: Replace this link with the actual image URL or file path -->
+                <figure class="image is-128x128 is-inline-block mb-4">
+                  <img src="https://placehold.co/256x256/ecf0f1/2c3e50?text=NUB" alt="Profile picture of Nasir Uddin Bulbul" class="profile-picture">
+                </figure>
+                <h1 class="title is-3 has-text-white">Nasir Uddin Bulbul</h1>
+                <h2 class="subtitle is-5 has-text-grey-light">Projects Manager</h2>
+                <div class="mt-5">
+                    <p class="is-size-6 has-text-weight-light">Dhaka, Bangladesh</p>
+                    <div class="buttons is-centered mt-4">
+                        <a href="#" class="button is-light is-outlined contact-icon" title="Email">
+                            <span class="icon"><i class="fas fa-envelope"></i></span>
+                        </a>
+                        <a href="#" class="button is-light is-outlined contact-icon" title="LinkedIn">
+                            <span class="icon"><i class="fab fa-linkedin"></i></span>
+                        </a>
+                        <a href="#" class="button is-light is-outlined contact-icon" title="Phone">
+                            <span class="icon"><i class="fas fa-phone"></i></span>
+                        </a>
+                    </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: Details -->
+            <div class="column is-8">
+              <div class="content-box">
+                <!-- About Me Section -->
+                <div class="about-me mb-6">
+                  <h3 class="title is-4 has-text-grey-darker">About Me</h3>
+                  <p class="has-text-justified">
+                    A dynamic and results-oriented Projects Manager with a robust background in Electro-Mechanical Engineering. My career spans diverse roles from hands-on engineering to industrial surveying and maintenance management. I possess a comprehensive understanding of the project lifecycle and am adept at leading cross-functional teams to deliver projects efficiently, ensuring they meet the highest standards of quality while adhering to deadlines and budgets.
+                  </p>
+                </div>
+
+                <!-- Work Experience Section -->
+                <div class="experience mb-6">
+                  <h3 class="title is-4 has-text-grey-darker">Work Experience</h3>
+                  <div class="timeline">
+                    <div class="timeline-item">
+                      <p class="is-size-6 has-text-weight-semibold">Projects Manager at Shohagh Group (Shohagh CNG)</p>
+                      <p class="is-size-7 has-text-grey">Current Role</p>
+                    </div>
+                    <div class="timeline-item">
+                      <p class="is-size-6 has-text-weight-semibold">Assistant Manager Maintenance at Giant Textiles Ltd</p>
+                    </div>
+                    <div class="timeline-item">
+                      <p class="is-size-6 has-text-weight-semibold">Industrial Surveyor (Electrical) at Bureau Veritas</p>
+                    </div>
+                    <div class="timeline-item">
+                      <p class="is-size-6 has-text-weight-semibold">Engineer at Navana</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Education Section -->
+                <div class="education">
+                  <h3 class="title is-4 has-text-grey-darker">Education</h3>
+                  <div class="media">
+                    <figure class="media-left">
+                      <p class="image is-48x48">
+                        <span class="icon is-large"><i class="fas fa-2x fa-university"></i></span>
+                      </p>
+                    </figure>
+                    <div class="media-content">
+                      <p class="is-size-6 has-text-weight-semibold">MEng, Electro-Mechanical Engineering</p>
+                      <p class="is-size-7 has-text-grey">World University of Bangladesh</p>
+                    </div>
+                  </div>
+                  <div class="media">
+                    <figure class="media-left">
+                      <p class="image is-48x48">
+                        <span class="icon is-large"><i class="fas fa-2x fa-award"></i></span>
+                      </p>
+                    </figure>
+                    <div class="media-content">
+                      <p class="is-size-6 has-text-weight-semibold">Diploma in Engineering</p>
+                      <p class="is-size-7 has-text-grey">Pabna Polytechnic Institute, Pabna</p>
+                    </div>
+                  </div>
+                  <div class="media">
+                    <figure class="media-left">
+                      <p class="image is-48x48">
+                        <span class="icon is-large"><i class="fas fa-2x fa-school"></i></span>
+                      </p>
+                    </figure>
+                    <div class="media-content">
+                      <p class="is-size-6 has-text-weight-semibold">High School</p>
+                      <p class="is-size-7 has-text-grey">St. Rita's High School</p>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
